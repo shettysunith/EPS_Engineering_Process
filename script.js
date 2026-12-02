@@ -84,7 +84,7 @@ const workbookAdasPrograms = [
     "id": "aras",
     "name": "ARAS",
     "label": "ARAS",
-    "description": "Resource matrix view from ADAS_Resource_Planning.xlsx.",
+    "description": "Resource planning as of 2 December 2026.",
     "functions": [
       [
         "Program Management",
@@ -95,7 +95,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ]
         ]
       ],
@@ -108,7 +110,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "System Engineer",
@@ -116,7 +120,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "System Architect",
@@ -124,7 +130,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ]
         ]
       ],
@@ -137,7 +145,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ]
         ]
       ],
@@ -150,7 +160,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "RF engineer",
@@ -158,7 +170,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "Driving Funciton Architect",
@@ -166,7 +180,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "Motion planner & Controller",
@@ -174,7 +190,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ]
         ]
       ],
@@ -187,7 +205,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "SW Developer (Outsourcing)",
@@ -195,7 +215,9 @@ const workbookAdasPrograms = [
             0,
             2,
             2,
-            true
+            true,
+            0,
+            0
           ],
           [
             "SW Integrator + CI,CD",
@@ -203,7 +225,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ]
         ]
       ],
@@ -216,7 +240,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "HIL Experts",
@@ -224,7 +250,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "Test Engineer",
@@ -232,7 +260,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "Vehile test Expert",
@@ -240,7 +270,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "Vehicle test Engineers",
@@ -248,7 +280,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ]
         ]
       ],
@@ -261,17 +295,37 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ]
         ]
       ]
-    ]
+    ],
+    "sourceTotals": {
+      "internal": [
+        17,
+        5,
+        12
+      ],
+      "external": [
+        2,
+        0,
+        2
+      ],
+      "total": [
+        19,
+        5,
+        14
+      ]
+    },
+    "sourceIssues": []
   },
   {
     "id": "aras-x",
     "name": "ARAS-X (Connectivity)",
     "label": "ARAS-X (Connectivity)",
-    "description": "Resource matrix view from ADAS_Resource_Planning.xlsx.",
+    "description": "Resource planning as of 2 December 2026.",
     "functions": [
       [
         "Program Management",
@@ -282,7 +336,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ]
         ]
       ],
@@ -295,7 +351,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "System Engineer",
@@ -303,15 +361,19 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "System Architect",
-            1,
-            1,
+            2,
+            2,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "Functional Safety",
@@ -319,7 +381,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "Cyber Security",
@@ -327,7 +391,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ]
         ]
       ],
@@ -340,7 +406,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "HW Archtect",
@@ -348,7 +416,9 @@ const workbookAdasPrograms = [
             0,
             1,
             1,
-            true
+            true,
+            0,
+            0
           ],
           [
             "HW Engineer",
@@ -356,7 +426,9 @@ const workbookAdasPrograms = [
             0,
             2,
             2,
-            false
+            false,
+            0,
+            0
           ],
           [
             "PCB Layout Engineer(Outsourced)",
@@ -364,7 +436,9 @@ const workbookAdasPrograms = [
             0,
             1,
             1,
-            false
+            false,
+            0,
+            0
           ],
           [
             "Mech Engg",
@@ -372,7 +446,9 @@ const workbookAdasPrograms = [
             0,
             1,
             1,
-            true
+            true,
+            0,
+            0
           ]
         ]
       ],
@@ -385,7 +461,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "RF engineer",
@@ -393,7 +471,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "Driving Funciton Architect",
@@ -401,7 +481,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "Environment Model",
@@ -409,7 +491,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "Motion planner & Controller",
@@ -417,7 +501,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ]
         ]
       ],
@@ -430,15 +516,19 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "SW Developer (Outsourcing)",
             0,
             0,
-            2,
-            2,
-            true
+            4,
+            4,
+            true,
+            0,
+            0
           ],
           [
             "SW Integrator + CI,CD",
@@ -446,7 +536,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ]
         ]
       ],
@@ -459,7 +551,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "HIL Experts",
@@ -467,15 +561,19 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "Test Engineer",
+            3,
+            1,
+            0,
+            0,
+            false,
             2,
-            0,
-            0,
-            0,
-            false
+            0
           ],
           [
             "Vehile test Expert",
@@ -483,7 +581,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "Vehicle test Engineers",
@@ -491,7 +591,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ]
         ]
       ],
@@ -504,17 +606,37 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ]
         ]
       ]
-    ]
+    ],
+    "sourceTotals": {
+      "internal": [
+        24,
+        8,
+        16
+      ],
+      "external": [
+        7,
+        0,
+        7
+      ],
+      "total": [
+        31,
+        8,
+        23
+      ]
+    },
+    "sourceIssues": []
   },
   {
     "id": "adas-l2-dms",
     "name": "ADAS L2 (Smart camera) + DMS",
     "label": "ADAS L2 (Smart camera) + DMS",
-    "description": "Resource matrix view from ADAS_Resource_Planning.xlsx.",
+    "description": "Resource planning as of 2 December 2026.",
     "functions": [
       [
         "Program Management",
@@ -525,7 +647,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ]
         ]
       ],
@@ -538,7 +662,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "System Lead",
@@ -546,7 +672,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "System Engineer",
@@ -554,7 +682,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "System Architect",
@@ -562,7 +692,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "Functional Safety",
@@ -570,7 +702,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "Cyber Security",
@@ -578,7 +712,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ]
         ]
       ],
@@ -591,7 +727,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "HW Archtect",
@@ -599,7 +737,9 @@ const workbookAdasPrograms = [
             0,
             1,
             1,
-            true
+            true,
+            0,
+            0
           ],
           [
             "HW Engineer",
@@ -607,7 +747,9 @@ const workbookAdasPrograms = [
             3,
             2,
             2,
-            false
+            false,
+            0,
+            0
           ],
           [
             "PCB Layout Engineer(Outsourced)",
@@ -615,7 +757,9 @@ const workbookAdasPrograms = [
             0,
             1,
             1,
-            false
+            false,
+            0,
+            0
           ],
           [
             "Mech Engg",
@@ -623,7 +767,9 @@ const workbookAdasPrograms = [
             0,
             1,
             1,
-            true
+            true,
+            0,
+            0
           ]
         ]
       ],
@@ -636,7 +782,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "Deep Learning Engineer",
@@ -644,7 +792,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            false
+            false,
+            3,
+            0
           ],
           [
             "Calibration Chain",
@@ -652,7 +802,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "L3 Testing Perception",
@@ -660,7 +812,9 @@ const workbookAdasPrograms = [
             1,
             3,
             3,
-            false
+            false,
+            0,
+            0
           ],
           [
             "Driving Funciton Architect",
@@ -668,7 +822,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "DF Experts",
@@ -676,7 +832,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            1,
+            0
           ],
           [
             "DF Developer",
@@ -684,7 +842,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "Environment Model",
@@ -692,7 +852,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "Motion planner & Controller",
@@ -700,7 +862,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "State Estimation",
@@ -708,7 +872,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "*Data Pipeline",
@@ -716,7 +882,9 @@ const workbookAdasPrograms = [
             0,
             4,
             4,
-            false
+            false,
+            0,
+            0
           ],
           [
             "* Simulation",
@@ -724,7 +892,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "*MLOPS",
@@ -732,7 +902,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "*L3  Test",
@@ -740,7 +912,9 @@ const workbookAdasPrograms = [
             4,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ]
         ]
       ],
@@ -753,7 +927,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "SW Developer (Outsourcing)",
@@ -761,7 +937,9 @@ const workbookAdasPrograms = [
             0,
             6,
             6,
-            true
+            true,
+            0,
+            0
           ],
           [
             "SW Integrator + CI,CD",
@@ -769,7 +947,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ]
         ]
       ],
@@ -782,7 +962,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "HIL Experts",
@@ -790,7 +972,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "Test Engineer",
@@ -798,7 +982,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            3,
+            0
           ],
           [
             "Vehile test Expert",
@@ -806,7 +992,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "Vehicle test Engineers",
@@ -814,7 +1002,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            2,
+            0
           ]
         ]
       ],
@@ -827,17 +1017,54 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ]
         ]
       ]
+    ],
+    "sourceTotals": {
+      "internal": [
+        50,
+        20,
+        30
+      ],
+      "external": [
+        18,
+        0,
+        18
+      ],
+      "total": [
+        68,
+        20,
+        48
+      ]
+    },
+    "sourceIssues": [
+      {
+        "row": 30,
+        "role": "*Data Pipeline",
+        "needs": [
+          2,
+          4
+        ],
+        "current": [
+          0,
+          0
+        ],
+        "open": [
+          0,
+          4
+        ]
+      }
     ]
   },
   {
     "id": "adas-l2-plus",
     "name": "ADAS L2+",
     "label": "ADAS L2+",
-    "description": "Resource matrix view from ADAS_Resource_Planning.xlsx.",
+    "description": "Resource planning as of 2 December 2026.",
     "functions": [
       [
         "Program Management",
@@ -848,7 +1075,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ]
         ]
       ],
@@ -861,7 +1090,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "System Lead",
@@ -869,7 +1100,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "System Engineer",
@@ -877,7 +1110,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "System Architect",
@@ -885,7 +1120,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "Functional Safety",
@@ -893,7 +1130,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "Cyber Security",
@@ -901,7 +1140,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ]
         ]
       ],
@@ -914,7 +1155,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "HW Archtect",
@@ -922,7 +1165,9 @@ const workbookAdasPrograms = [
             0,
             1,
             1,
-            true
+            true,
+            0,
+            0
           ],
           [
             "HW Engineer",
@@ -930,7 +1175,9 @@ const workbookAdasPrograms = [
             3,
             2,
             2,
-            false
+            false,
+            0,
+            0
           ],
           [
             "PCB Layout Engineer(Outsourced)",
@@ -938,7 +1185,9 @@ const workbookAdasPrograms = [
             0,
             1,
             1,
-            false
+            false,
+            0,
+            0
           ],
           [
             "Mech Engg",
@@ -946,7 +1195,9 @@ const workbookAdasPrograms = [
             0,
             1,
             1,
-            true
+            true,
+            0,
+            0
           ]
         ]
       ],
@@ -959,7 +1210,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "Deep Learning Engineer",
@@ -967,7 +1220,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            false
+            false,
+            3,
+            0
           ],
           [
             "Calibration Chain",
@@ -975,7 +1230,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "L3 Testing Perception",
@@ -983,7 +1240,9 @@ const workbookAdasPrograms = [
             1,
             3,
             3,
-            false
+            false,
+            0,
+            0
           ],
           [
             "Radar Perception Lead",
@@ -991,7 +1250,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "Radar Perception Expert",
@@ -999,7 +1260,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "RF engineer",
@@ -1007,7 +1270,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "Driving Funciton Architect",
@@ -1015,7 +1280,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "DF Experts",
@@ -1023,7 +1290,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            1,
+            0
           ],
           [
             "DF Developer",
@@ -1031,7 +1300,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "Environment Model",
@@ -1039,7 +1310,9 @@ const workbookAdasPrograms = [
             3,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "Motion planner & Controller",
@@ -1047,7 +1320,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "State Estimation",
@@ -1055,7 +1330,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "*Data Pipeline",
@@ -1063,7 +1340,9 @@ const workbookAdasPrograms = [
             0,
             4,
             4,
-            false
+            false,
+            0,
+            0
           ],
           [
             "* Simulation",
@@ -1071,7 +1350,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "*MLOPS",
@@ -1079,7 +1360,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "*L3  Test",
@@ -1087,7 +1370,9 @@ const workbookAdasPrograms = [
             4,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ]
         ]
       ],
@@ -1100,7 +1385,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            1,
+            0
           ],
           [
             "SW Developer (Outsourcing)",
@@ -1108,7 +1395,9 @@ const workbookAdasPrograms = [
             0,
             6,
             6,
-            true
+            true,
+            0,
+            0
           ],
           [
             "SW Integrator + CI,CD",
@@ -1116,7 +1405,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ]
         ]
       ],
@@ -1129,7 +1420,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "HIL Experts",
@@ -1137,15 +1430,19 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "Test Engineer",
             4,
+            2,
             0,
             0,
-            0,
-            false
+            false,
+            2,
+            0
           ],
           [
             "Vehile test Expert",
@@ -1153,7 +1450,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "Vehicle test Engineers",
@@ -1161,7 +1460,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            2,
+            0
           ]
         ]
       ],
@@ -1174,17 +1475,54 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ]
         ]
       ]
+    ],
+    "sourceTotals": {
+      "internal": [
+        59,
+        18,
+        41
+      ],
+      "external": [
+        18,
+        0,
+        18
+      ],
+      "total": [
+        77,
+        18,
+        59
+      ]
+    },
+    "sourceIssues": [
+      {
+        "row": 30,
+        "role": "*Data Pipeline",
+        "needs": [
+          2,
+          4
+        ],
+        "current": [
+          0,
+          0
+        ],
+        "open": [
+          0,
+          4
+        ]
+      }
     ]
   },
   {
     "id": "adas-l2-plus-plus",
     "name": "ADAS L2++",
     "label": "ADAS L2++",
-    "description": "Resource matrix view from ADAS_Resource_Planning.xlsx.",
+    "description": "Resource planning as of 2 December 2026.",
     "functions": [
       [
         "Program Management",
@@ -1195,7 +1533,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ]
         ]
       ],
@@ -1208,7 +1548,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "System Lead",
@@ -1216,7 +1558,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "System Engineer",
@@ -1224,7 +1568,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "System Architect",
@@ -1232,7 +1578,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "Functional Safety",
@@ -1240,7 +1588,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "Cyber Security",
@@ -1248,7 +1598,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ]
         ]
       ],
@@ -1261,7 +1613,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "HW Archtect",
@@ -1269,7 +1623,9 @@ const workbookAdasPrograms = [
             0,
             1,
             1,
-            true
+            true,
+            0,
+            0
           ],
           [
             "HW Engineer",
@@ -1277,7 +1633,9 @@ const workbookAdasPrograms = [
             3,
             2,
             2,
-            false
+            false,
+            0,
+            0
           ],
           [
             "PCB Layout Engineer(Outsourced)",
@@ -1285,7 +1643,9 @@ const workbookAdasPrograms = [
             0,
             1,
             1,
-            false
+            false,
+            0,
+            0
           ],
           [
             "Mech Engg",
@@ -1293,7 +1653,9 @@ const workbookAdasPrograms = [
             0,
             1,
             1,
-            true
+            true,
+            0,
+            0
           ]
         ]
       ],
@@ -1306,7 +1668,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "Deep Learning Engineer",
@@ -1314,7 +1678,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            false
+            false,
+            3,
+            0
           ],
           [
             "Calibration Chain",
@@ -1322,7 +1688,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "L3 Testing Perception",
@@ -1330,7 +1698,9 @@ const workbookAdasPrograms = [
             1,
             3,
             3,
-            false
+            false,
+            0,
+            0
           ],
           [
             "Radar Perception Lead",
@@ -1338,7 +1708,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "Radar Perception Expert",
@@ -1346,7 +1718,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "RF engineer",
@@ -1354,7 +1728,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "Driving Funciton Architect",
@@ -1362,7 +1738,9 @@ const workbookAdasPrograms = [
             0,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "DF Experts",
@@ -1370,7 +1748,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            1,
+            0
           ],
           [
             "DF Developer",
@@ -1378,7 +1758,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "Environment Model",
@@ -1386,7 +1768,9 @@ const workbookAdasPrograms = [
             3,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "Motion planner & Controller",
@@ -1394,7 +1778,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "State Estimation",
@@ -1402,7 +1788,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "*Data Pipeline",
@@ -1410,7 +1798,9 @@ const workbookAdasPrograms = [
             0,
             4,
             4,
-            false
+            false,
+            0,
+            0
           ],
           [
             "* Simulation",
@@ -1418,7 +1808,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "*MLOPS",
@@ -1426,7 +1818,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ],
           [
             "*L3  Test",
@@ -1434,7 +1828,9 @@ const workbookAdasPrograms = [
             4,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ]
         ]
       ],
@@ -1447,7 +1843,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            1,
+            0
           ],
           [
             "SW Developer (Outsourcing)",
@@ -1455,7 +1853,9 @@ const workbookAdasPrograms = [
             0,
             6,
             6,
-            true
+            true,
+            0,
+            0
           ],
           [
             "SW Integrator + CI,CD",
@@ -1463,7 +1863,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ]
         ]
       ],
@@ -1476,7 +1878,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "HIL Experts",
@@ -1484,15 +1888,19 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            1,
+            0
           ],
           [
             "Test Engineer",
             4,
+            2,
             0,
             0,
-            0,
-            false
+            false,
+            2,
+            0
           ],
           [
             "Vehile test Expert",
@@ -1500,7 +1908,9 @@ const workbookAdasPrograms = [
             2,
             0,
             0,
-            true
+            true,
+            0,
+            0
           ],
           [
             "Vehicle test Engineers",
@@ -1508,7 +1918,9 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            2,
+            0
           ]
         ]
       ],
@@ -1521,10 +1933,47 @@ const workbookAdasPrograms = [
             1,
             0,
             0,
-            false
+            false,
+            0,
+            0
           ]
         ]
       ]
+    ],
+    "sourceTotals": {
+      "internal": [
+        59,
+        18,
+        41
+      ],
+      "external": [
+        18,
+        0,
+        18
+      ],
+      "total": [
+        77,
+        18,
+        59
+      ]
+    },
+    "sourceIssues": [
+      {
+        "row": 30,
+        "role": "*Data Pipeline",
+        "needs": [
+          2,
+          4
+        ],
+        "current": [
+          0,
+          0
+        ],
+        "open": [
+          0,
+          4
+        ]
+      }
     ]
   }
 ];
@@ -1932,41 +2381,58 @@ function renderOrganizationUnitsPage() {
 function adasTotals(program) {
   const rows = program.functions.flatMap(([, roles]) => roles);
   const metrics = rows.map(adasRoleMetrics);
-  const calculated = { functions: program.functions.length, roles: rows.length, required: metrics.reduce((sum, row) => sum + row.needs, 0), gap: metrics.reduce((sum, row) => sum + row.open, 0), internalNeeds: metrics.reduce((sum, row) => sum + row.internalNeeds, 0), internalOpen: metrics.reduce((sum, row) => sum + row.internalOpen, 0), externalNeeds: metrics.reduce((sum, row) => sum + row.externalNeeds, 0), externalOpen: metrics.reduce((sum, row) => sum + row.externalOpen, 0) };
-  return calculated;
+  const sum = key => metrics.reduce((total, row) => total + row[key], 0);
+  return {
+    needs: sum("needs"), current: sum("current"), open: sum("open"),
+    internalNeeds: sum("internalNeeds"), internalCurrent: sum("internalCurrent"), internalOpen: sum("internalOpen"),
+    externalNeeds: sum("externalNeeds"), externalCurrent: sum("externalCurrent"), externalOpen: sum("externalOpen")
+  };
 }
 
 function adasRoleMetrics(row) {
-  const needs = Number(row[1] || 0);
-  const open = Number(row[2] || 0);
   const hasSplit = row.length >= 5;
-  const internalNeeds = hasSplit ? Number(row[1] || 0) : needs;
-  const internalOpen = hasSplit ? Number(row[2] || 0) : open;
-  const externalNeeds = hasSplit ? Number(row[3] || 0) : (/outsource|external|data pipeline/i.test(String(row[0] || "")) ? needs : 0);
-  const externalOpen = hasSplit ? Number(row[4] || 0) : (/outsource|external|data pipeline/i.test(String(row[0] || "")) ? open : 0);
-  return { needs: internalNeeds + externalNeeds, open: internalOpen + externalOpen, internalNeeds, internalOpen, externalNeeds, externalOpen, mandatory: Boolean(row[5]) || /\*$/.test(String(row[0] || "")) };
+  const internalNeeds = Number(row[1] || 0);
+  const internalOpen = Number(row[2] || 0);
+  const externalNeeds = hasSplit ? Number(row[3] || 0) : 0;
+  const externalOpen = hasSplit ? Number(row[4] || 0) : 0;
+  const internalCurrent = row.length >= 8 ? Number(row[6] || 0) : internalNeeds - internalOpen;
+  const externalCurrent = row.length >= 8 ? Number(row[7] || 0) : externalNeeds - externalOpen;
+  return {
+    needs: internalNeeds + externalNeeds, current: internalCurrent + externalCurrent, open: internalOpen + externalOpen,
+    internalNeeds, internalCurrent, internalOpen, externalNeeds, externalCurrent, externalOpen,
+    mandatory: Boolean(row[5])
+  };
 }
 
 function adasChart(program) {
   const totals = adasTotals(program);
-  return `<article class="adas-chart-card"><header><h3><a href="#/organization-units/adas/${program.id}">${escapeHtml(program.name)}</a></h3><span>${totals.gap} open of ${totals.required} needed</span></header><div class="adas-chart-legend"><span class="legend-filled">Needed</span><span class="legend-missing">Open</span></div><p class="chart-card-meta">Internal ${totals.internalNeeds - totals.internalOpen}/${totals.internalNeeds} · External ${totals.externalNeeds - totals.externalOpen}/${totals.externalNeeds}</p>${program.functions.map(([discipline, roles]) => { const required = roles.reduce((s, r) => s + adasRoleMetrics(r).needs, 0); const gap = roles.reduce((s, r) => s + adasRoleMetrics(r).open, 0); const filled = required - gap; const width = required ? (filled / required) * 100 : 0; return `<div class="adas-bar-row"><span class="adas-bar-label">${escapeHtml(discipline)}</span><span class="adas-bar-track"><span class="adas-bar-filled" style="width:${width}%"></span><span class="adas-bar-missing" style="width:${100 - width}%"></span></span><span class="adas-bar-value">${filled}/${required}</span></div>`; }).join("")}</article>`;
+  return `<article class="adas-chart-card"><header><h3><a href="#/organization-units/adas/${program.id}">${escapeHtml(program.name)}</a></h3><span>${totals.needs} needs · ${totals.current} current · ${totals.open} open</span></header><div class="adas-chart-legend"><span class="legend-filled">Current</span><span class="legend-missing">Open</span></div>${program.functions.map(([discipline, roles]) => { const metrics = roles.map(adasRoleMetrics); const needs = metrics.reduce((s, r) => s + r.needs, 0); const current = metrics.reduce((s, r) => s + r.current, 0); const open = metrics.reduce((s, r) => s + r.open, 0); return `<div class="adas-bar-row"><span class="adas-bar-label">${escapeHtml(discipline)}</span><span class="adas-bar-track"><span class="adas-bar-filled" style="width:${needs ? (current / needs) * 100 : 0}%"></span><span class="adas-bar-missing" style="width:${needs ? (open / needs) * 100 : 0}%"></span></span><span class="adas-bar-value">${needs}/${current}/${open}</span></div>`; }).join("")}</article>`;
 }
 
 function renderAdasHierarchy(program) {
   const display = [["Program Management", "Program Management"], ["System", "System Engineering"], ["Hardware", "HW & MECH"], ["ASW", "ASW: Perception Stack Partnership *"], ["Platform SW", "Platform SW"], ["Test & Validation", "Test & Validation"], ["Process & QA", "Process & QA"]];
   const byName = new Map(program.functions);
-  const roleCard = row => { const m = adasRoleMetrics(row); return `<li class="org-tree-role${m.open > 0 ? " role-open" : ""}${m.mandatory ? " role-mandatory" : ""}"><span>${escapeHtml(row[0])}</span><b>${m.needs}/${m.open}</b></li>`; };
-  const disciplineCard = ([key, label]) => { const roles = byName.get(key) || []; const needed = roles.filter(r => adasRoleMetrics(r).needs > 0); const needs = needed.reduce((s,r) => s + adasRoleMetrics(r).needs,0); const open = needed.reduce((s,r) => s + adasRoleMetrics(r).open,0); return `<article class="org-tree-discipline${open ? " tree-open" : ""}"><header><h3>${escapeHtml(label)}</h3><span>${needs} needs · ${open} open</span></header><ul>${needed.length ? needed.map(roleCard).join("") : "<li class=\"org-tree-empty\">No roles needed</li>"}</ul></article>`; };
+  const roleCard = row => { const m = adasRoleMetrics(row); return `<li class="org-tree-role${m.open > 0 ? " role-open" : ""}${m.mandatory ? " role-mandatory" : ""}"><span>${escapeHtml(row[0])}</span><b title="Needs / Current / Open">${m.needs}/${m.current}/${m.open}</b></li>`; };
+  const disciplineCard = ([key, label]) => { const roles = byName.get(key) || []; const needed = roles.filter(r => adasRoleMetrics(r).needs > 0); const metrics = needed.map(adasRoleMetrics); const needs = metrics.reduce((s,r) => s + r.needs,0); const current = metrics.reduce((s,r) => s + r.current,0); const open = metrics.reduce((s,r) => s + r.open,0); return `<article class="org-tree-discipline${open ? " tree-open" : ""}"><header><h3>${escapeHtml(label)}</h3><span>${needs} needs · ${current} current · ${open} open</span></header><ul>${needed.length ? needed.map(roleCard).join("") : "<li class=\"org-tree-empty\">No roles needed</li>"}</ul></article>`; };
   const totals = adasTotals(program);
-  return `<div class="org-tree"><div class="org-tree-root"><small>PROGRAM</small><h3>${escapeHtml(program.name)}</h3><p>${totals.required} needs · ${totals.gap} open</p></div><div class="org-tree-branch"></div><div class="org-tree-grid">${display.map(disciplineCard).join("")}</div><div class="org-tree-key"><strong>Key</strong><span>Role counts are shown as NEEDS / OPEN.</span><span>Pink role labels indicate mandatory execution roles.</span></div></div>`;
+  return `<div class="org-tree"><div class="org-tree-root"><small>PROGRAM</small><h3>${escapeHtml(program.name)}</h3><p>${totals.needs} needs · ${totals.current} current · ${totals.open} open</p></div><div class="org-tree-branch"></div><div class="org-tree-grid">${display.map(disciplineCard).join("")}</div><div class="org-tree-key"><strong>Key</strong><span>Role counts: Needs / Current / Open.</span><span>Pink role labels indicate mandatory execution roles.</span></div></div>`;
+}
+
+function adasSourceWarning(program) {
+  const totals = adasTotals(program);
+  const source = program.sourceTotals?.total || [];
+  const differs = source[0] !== totals.needs || source[1] !== totals.current || source[2] !== totals.open;
+  if (!differs && !program.sourceIssues?.length) return "";
+  const rowIssue = program.sourceIssues?.length ? ` The ${program.sourceIssues.map(issue => escapeHtml(issue.role)).join(", ")} Open entry does not equal Needs minus Current.` : "";
+  return `<p class="adas-source-warning"><strong>Workbook reconciliation:</strong> Role rows total ${totals.needs} Needs / ${totals.current} Current / ${totals.open} Open; the workbook subtotal shows ${source[0]} / ${source[1]} / ${source[2]}. Parenthesized entries are counted as internal plus external positions.${rowIssue}</p>`;
 }
 
 function renderAdasPage() {
   app.innerHTML = `
     <div class="workspace-page adas-resource-page">
       <div class="breadcrumb"><a href="#/home">Home</a><span>/</span><a href="#/organization-units">Organization Units</a><span>/</span><span>ADAS</span></div>
-      <section class="detail-hero"><div class="hero-panel"><h1>ADAS Resource Planning</h1><p>Program-level needs and open resource counts for five ADAS programs, split between internal and external capacity.</p></div></section>
-      <section class="info-block"><h2>Program summary</h2><div class="adas-program-grid">${adasPrograms.map(program => { const totals = adasTotals(program); const rows = program.functions.flatMap(([, roles]) => roles); const mandatory = rows.filter(r => adasRoleMetrics(r).mandatory).length; const mandatoryMissing = rows.filter(r => adasRoleMetrics(r).mandatory && adasRoleMetrics(r).open > 0).length; return `<article class="adas-program-card"><h3><a href="#/organization-units/adas/${program.id}">${escapeHtml(program.name)}</a></h3><dl><div><dt>Internal needs / open</dt><dd>${totals.internalNeeds} / ${totals.internalOpen}</dd></div><div><dt>External needs / open</dt><dd>${totals.externalNeeds} / ${totals.externalOpen}</dd></div><div><dt>Mandatory roles</dt><dd>${mandatory}</dd></div><div><dt>Mandatory missing</dt><dd class="gap-value">${mandatoryMissing}</dd></div></dl><a class="card-link" href="#/organization-units/adas/${program.id}">View detailed breakdown →</a></article>`; }).join("")}</div></section>
+      <section class="detail-hero"><div class="hero-panel"><h1>ADAS Resource Planning</h1><p>Needs, Current, and Open positions for five ADAS programs, split between internal and external capacity.</p></div></section>
+      <section class="info-block"><h2>Program summary</h2><p class="chart-note">Counts below sum the role rows in the 2 December Resource_Planning worksheet. Open is shown as entered in the workbook.</p><div class="adas-program-grid">${adasPrograms.map(program => { const totals = adasTotals(program); const rows = program.functions.flatMap(([, roles]) => roles); const mandatory = rows.filter(r => adasRoleMetrics(r).mandatory).length; const mandatoryMissing = rows.filter(r => adasRoleMetrics(r).mandatory && adasRoleMetrics(r).open > 0).length; return `<article class="adas-program-card"><h3><a href="#/organization-units/adas/${program.id}">${escapeHtml(program.name)}</a></h3><div class="adas-count-grid"><span></span><b>Needs</b><b>Current</b><b>Open</b><span>Total</span><strong>${totals.needs}</strong><strong>${totals.current}</strong><strong>${totals.open}</strong><span>Internal</span><strong>${totals.internalNeeds}</strong><strong>${totals.internalCurrent}</strong><strong>${totals.internalOpen}</strong><span>External</span><strong>${totals.externalNeeds}</strong><strong>${totals.externalCurrent}</strong><strong>${totals.externalOpen}</strong></div><p class="adas-mandatory-count">Mandatory roles: <strong>${mandatory}</strong> · Mandatory missing: <strong>${mandatoryMissing}</strong></p>${adasSourceWarning(program)}<a class="card-link" href="#/organization-units/adas/${program.id}">View detailed breakdown →</a></article>`; }).join("")}</div></section>
       <section class="info-block org-roles-entry"><h2>Organization roles</h2><p>Explore the disciplines, role descriptions, responsibilities, and expected work products used in ADAS planning.</p><a class="card-link" href="#/organization-units/adas/org-roles">Org Roles →</a></section>
     </div>`;
 }
@@ -2049,9 +2515,9 @@ function renderAdasProgramPage(programId) {
   app.innerHTML = `
     <div class="workspace-page adas-resource-page">
       <div class="breadcrumb"><a href="#/home">Home</a><span>/</span><a href="#/organization-units">Organization Units</a><span>/</span><a href="#/organization-units/adas">ADAS</a><span>/</span><span>${escapeHtml(program.name)}</span></div>
-      <section class="detail-hero"><div class="hero-panel"><h1>${escapeHtml(program.name)}</h1><p>${escapeHtml(program.description)} Required and gap headcounts are shown by function and role.</p></div></section>
-      <section class="info-block"><h2>Organization structure</h2>${renderAdasHierarchy(program)}</section>
-      <section class="info-block"><h2>Discipline and role headcount</h2><p class="chart-note">Only roles needed by this program are shown. Pink-highlighted roles are mandatory for execution. Open roles are highlighted in the hierarchy and table.</p><div class="table-scroll"><table class="workspace-table adas-resource-table"><thead><tr><th>Discipline</th><th>Role</th><th>Internal needs</th><th>Internal open</th><th>External needs</th><th>External open</th></tr></thead><tbody>${program.functions.map(([fn, allRoles]) => { const roles = allRoles.filter(row => adasRoleMetrics(row).needs > 0); return roles.map((row, index) => { const m = adasRoleMetrics(row); return `<tr class="${m.mandatory ? "mandatory-role" : ""} ${m.open > 0 ? "open-role" : ""}">${index === 0 ? `<td rowspan="${roles.length}"><strong>${escapeHtml(fn)}</strong></td>` : ""}<td>${escapeHtml(row[0])}${m.mandatory ? " <em>Mandatory</em>" : ""}</td><td>${m.internalNeeds}</td><td class="${m.internalOpen > 0 ? "gap-cell" : "ok-cell"}">${m.internalOpen}</td><td>${m.externalNeeds}</td><td class="${m.externalOpen > 0 ? "gap-cell" : "ok-cell"}">${m.externalOpen}</td></tr>`; }).join(""); }).join("")}</tbody></table></div></section>
+      <section class="detail-hero"><div class="hero-panel"><h1>${escapeHtml(program.name)}</h1><p>${escapeHtml(program.description)} Needs, Current, and Open positions are shown by discipline and role.</p></div></section>
+      <section class="info-block"><h2>Organization structure</h2>${renderAdasHierarchy(program)}${adasSourceWarning(program)}</section>
+      <section class="info-block"><h2>Discipline and role headcount</h2><p class="chart-note">Only roles needed by this program are shown. Pink role labels are mandatory for execution. Counts are Needs / Current / Open.</p><div class="table-scroll"><table class="workspace-table adas-resource-table"><thead><tr><th rowspan="2">Discipline</th><th rowspan="2">Role</th><th colspan="3">Internal</th><th colspan="3">External</th></tr><tr><th>Needs</th><th>Current</th><th>Open</th><th>Needs</th><th>Current</th><th>Open</th></tr></thead><tbody>${program.functions.map(([fn, allRoles]) => { const roles = allRoles.filter(row => adasRoleMetrics(row).needs > 0); return roles.map((row, index) => { const m = adasRoleMetrics(row); return `<tr class="${m.mandatory ? "mandatory-role" : ""} ${m.open > 0 ? "open-role" : ""}">${index === 0 ? `<td rowspan="${roles.length}"><strong>${escapeHtml(fn)}</strong></td>` : ""}<td>${escapeHtml(row[0])}${m.mandatory ? " <em>Mandatory</em>" : ""}</td><td>${m.internalNeeds}</td><td>${m.internalCurrent}</td><td class="${m.internalOpen > 0 ? "gap-cell" : "ok-cell"}">${m.internalOpen}</td><td>${m.externalNeeds}</td><td>${m.externalCurrent}</td><td class="${m.externalOpen > 0 ? "gap-cell" : "ok-cell"}">${m.externalOpen}</td></tr>`; }).join(""); }).join("")}</tbody></table></div></section>
       <nav class="maturity-pager" aria-label="ADAS program navigation"><a href="#/organization-units/adas"><small>Return</small><strong>ADAS summary</strong></a></nav>
     </div>`;
 }
