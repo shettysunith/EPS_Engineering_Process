@@ -2320,9 +2320,55 @@ function roleResponsibilities(role) {
   return `Own the ${role.toLowerCase()} responsibilities assigned to the project, coordinate with affected disciplines, maintain traceability and objective evidence, raise risks and deviations early, and support maturity and release decisions.`;
 }
 
+function renderReleaseAuthorityDiagram() {
+  const cx = 320, cy = 320;
+  const point = (radius, degrees) => {
+    const angle = (degrees - 90) * Math.PI / 180;
+    return [cx + radius * Math.cos(angle), cy + radius * Math.sin(angle)];
+  };
+  const sector = (inner, outer, start, end, fill) => {
+    const [x1, y1] = point(outer, start), [x2, y2] = point(outer, end);
+    const [x3, y3] = point(inner, end), [x4, y4] = point(inner, start);
+    return `<path d="M ${x1} ${y1} A ${outer} ${outer} 0 ${end - start > 180 ? 1 : 0} 1 ${x2} ${y2} L ${x3} ${y3} A ${inner} ${inner} 0 ${end - start > 180 ? 1 : 0} 0 ${x4} ${y4} Z" fill="${fill}" stroke="#fff" stroke-opacity=".18"/>`;
+  };
+  const label = (text, radius, degrees, size = 16) => {
+    const [x, y] = point(radius, degrees);
+    return `<text x="${x}" y="${y}" text-anchor="middle" dominant-baseline="middle" fill="#fff" font-size="${size}">${text}</text>`;
+  };
+  return `<svg class="release-authority-diagram" viewBox="0 0 640 640" role="img" aria-label="Release authority: Engineering Head or Releaser at the center; Technical Lead, Program Manager, Quality Assurance, and NPI Manager in the inner ring. The Technical Lead has Systems, Software, Hardware, and Mechanical engineering participants in the outer ring.">
+    ${sector(104, 190, 270, 360, "#493e99")}
+    ${sector(104, 190, 0, 90, "#693381")}
+    ${sector(104, 190, 90, 180, "#853078")}
+    ${sector(104, 190, 180, 270, "#a2256c")}
+    ${sector(190, 280, 270, 292.5, "#5a4ca0")}
+    ${sector(190, 280, 292.5, 315, "#69509b")}
+    ${sector(190, 280, 315, 337.5, "#7b4897")}
+    ${sector(190, 280, 337.5, 360, "#90418d")}
+    ${sector(190, 280, 0, 90, "#693381")}
+    ${sector(190, 280, 90, 180, "#853078")}
+    ${sector(190, 280, 180, 270, "#a2256c")}
+    <circle cx="320" cy="320" r="104" fill="#fff"/>
+    <text x="320" y="313" text-anchor="middle" fill="#923174" font-size="17" font-weight="700"><tspan x="320">Engineering Head /</tspan><tspan x="320" dy="23">Releaser</tspan></text>
+    ${label("TL", 145, 315)}${label("Program Manager", 151, 45, 15)}${label("QA", 145, 135)}${label("NPI Manager", 150, 225)}
+    ${label("ME", 236, 281.25)}${label("HW", 236, 303.75)}${label("SW", 236, 326.25)}${label("Systems", 236, 348.75, 14)}
+  </svg>`;
+}
+
+const releaseParticipants = [
+  ["Engineering Head / Releaser", "Chairs the release review, checks the evidence and unresolved risks, and records the final Go, Conditional Go, or No Go decision."],
+  ["Technical Lead (TL)", "Presents engineering readiness and coordinates Systems, SW, HW, and ME evidence for gate and material maturity reviews."],
+  ["Systems, SW, HW, and ME leads", "Confirm that their discipline's requirements, design, verification, deviations, and work products meet the proposed release criteria."],
+  ["Program Manager", "Confirms scope, schedule, resources, customer commitments, and the action plan for any conditional release."],
+  ["Quality Assurance (QA)", "Checks process compliance, review records, traceability, and closure or acceptance of quality findings."],
+  ["NPI Manager", "Confirms sourcing, tooling, manufacturing, supplier, and production readiness relevant to the gate or material maturity level."]
+];
+
 function renderRolesPage() {
   app.innerHTML = `
     <div class="roles-theme-page">${renderWorkspaceIntro("Roles", "Engineering roles are organized by discipline to clarify participation across development, verification, quality, supporting processes, and agile delivery.")}
+      <section class="info-block release-authority-section"><h2>Release Authority</h2><p>Gate releases and material maturity levels use a cross-functional review. The Engineering Head / Releaser makes the decision from the evidence presented by the participants below.</p>
+        <div class="release-authority-layout"><div class="release-authority-graphic">${renderReleaseAuthorityDiagram()}</div><div class="release-authority-participants"><h3>Release participants</h3><dl>${releaseParticipants.map(([role, description]) => `<div><dt>${escapeHtml(role)}</dt><dd>${escapeHtml(description)}</dd></div>`).join("")}</dl></div></div>
+      </section>
       <section class="info-block engineering-roles-section"><h2>Engineering Roles</h2><div class="engineering-discipline-grid">
         ${roleDisciplines.map(([discipline, roles]) => `<article class="engineering-discipline-card"><h3><a href="#/roles/${slugify(discipline)}">${escapeHtml(discipline)}</a></h3><ul>${roles.map(role => `<li>${escapeHtml(role)}</li>`).join("")}</ul><a class="card-link" href="#/roles/${slugify(discipline)}">View descriptions and responsibilities →</a></article>`).join("")}
       </div></section>

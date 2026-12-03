@@ -37,7 +37,7 @@
     {
       role: "Decision Authority",
       assignment: "Appointed maturity review forum",
-      responsibility: "Records the Go, Conditional Go, Hold, Recycle, or Kill decision."
+      responsibility: "Records the Go, Conditional Go, or No Go decision."
     }
   ];
 
@@ -977,9 +977,7 @@
                 <strong>Expected decision</strong>
                 <span>Go</span>
                 <span>Conditional Go</span>
-                <span>Hold</span>
-                <span>Recycle</span>
-                <span>Kill</span>
+                <span>No Go</span>
               </div>
             </section>
 
