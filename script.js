@@ -3050,7 +3050,7 @@ function updateActiveNav() {
   const isMaturity = location.hash.startsWith("#/phases-and-milestones/") || location.hash.startsWith("#/maturity/");
   const section = (location.hash || "#/home").replace("#/", "").split("/")[0];
   document.querySelectorAll("[data-nav]").forEach((link) => {
-    const shouldActivate = ["roles", "tools", "trainings", "organization-units", "phases-and-milestones", "review-system", "home-sub"].includes(section)
+    const shouldActivate = ["roles", "tools", "trainings", "organization-units", "phases-and-milestones", "sample-maturity", "review-system", "home-sub"].includes(section)
       ? link.dataset.nav === section
       : isAspice
       ? link.dataset.nav === "aspice"
@@ -3066,6 +3066,8 @@ function route() {
   const hash = location.hash || "#/home";
   if (hash === "#/home-sub") {
     renderHomeSubPage();
+  } else if (hash === "#/sample-maturity" && window.SampleMaturity) {
+    app.innerHTML = window.SampleMaturity.render();
   } else if (hash === "#/review-system" || hash.startsWith("#/review-system/")) {
     app.innerHTML = window.ReviewSystem.renderRoute(hash);
   } else if (hash.startsWith("#/aspice")) {
