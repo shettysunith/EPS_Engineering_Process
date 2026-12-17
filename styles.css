@@ -51,6 +51,7 @@ input {
   display: flex;
   flex-direction: column;
   height: 100vh;
+  overflow-y: auto;
   background: #263443;
   color: #ecf4fb;
 }
@@ -637,6 +638,9 @@ input {
   font-weight: 600;
 }
 
+.side-footer.team-link { flex: 0 0 auto; }
+.side-footer.team-link:hover, .side-footer.team-link.active { background: rgba(255,255,255,.13); color: #fff; box-shadow: inset 4px 0 0 var(--brand-red, #ed2f59); }
+
 .avatar {
   display: grid;
   width: 46px;
@@ -1100,6 +1104,17 @@ input {
   gap: 24px;
   margin-bottom: 26px;
 }
+
+.home-header-actions { display: grid; justify-items: end; gap: 14px; flex: 0 0 auto; }
+.release-version { display: flex; gap: 12px; align-items: center; color: var(--brand-blue, #374888); font-size: 13px; white-space: nowrap; }
+.release-version span { padding: 7px 10px; border: 1px solid var(--line); border-radius: 5px; background: #fff; }
+.release-version strong { color: var(--brand-red, #ed2f59); }
+.process-team-page .info-block { max-width: 760px; padding: 26px 30px; border-bottom: 4px solid var(--brand-red, #ed2f59); }
+.process-team-page h1 { margin: 0 0 16px; color: var(--brand-blue, #374888); }
+.process-team-list { display: grid; gap: 10px; }
+.process-team-group { padding: 14px 0; border-top: 1px solid var(--line); }
+.process-team-group h2 { margin: 0 0 6px; font-size: 18px; }
+.process-team-group p { margin: 0; line-height: 1.6; }
 
 .home-header h1 {
   margin: 0;

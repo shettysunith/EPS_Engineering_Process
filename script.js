@@ -2868,9 +2868,12 @@ function renderHome() {
           <h1>Engineering Process Stages</h1>
           <p>Select a stage to open its process page with responsible persons, work group, core activities, inputs, outputs, and artifact status.</p>
         </div>
-        <div class="view-actions" role="group" aria-label="View mode">
-          <button type="button" data-view="map" class="${viewMode === "map" ? "active" : ""}">Map</button>
-          <button type="button" data-view="list" class="${viewMode === "list" ? "active" : ""}">List</button>
+        <div class="home-header-actions">
+          <div class="release-version" aria-label="Version 0.8, status Draft"><span>Version: <strong>0.8</strong></span><span>Status: <strong>Draft</strong></span></div>
+          <div class="view-actions" role="group" aria-label="View mode">
+            <button type="button" data-view="map" class="${viewMode === "map" ? "active" : ""}">Map</button>
+            <button type="button" data-view="list" class="${viewMode === "list" ? "active" : ""}">List</button>
+          </div>
         </div>
       </div>
       ${resultHtml}
@@ -2879,6 +2882,27 @@ function renderHome() {
           ? listHtml
           : renderDiagram()
       }
+    </div>
+  `;
+}
+
+const processTeam = [
+  { title: "Author", people: ["Sunith Shetty"] },
+  { title: "Program management", people: ["Balakrishna Devanaboina"] },
+  { title: "QA", people: ["Satish Kumar R"] },
+  { title: "Reviewers", people: ["Sudeepth Puthumana", "Shamin Dudu T S", "Ashish Doorwar", "Dinesh M", "Rahul Jois"] }
+];
+
+function renderProcessTeamPage() {
+  app.innerHTML = `
+    <div class="workspace-page process-team-page">
+      <div class="breadcrumb"><a href="#/home">Home</a><span>/</span><span>Process Team</span></div>
+      <section class="info-block">
+        <h1>Process Team</h1>
+        <div class="process-team-list">${processTeam.map((group) => `
+          <div class="process-team-group"><h2>${escapeHtml(group.title)}</h2><p>${group.people.map(escapeHtml).join(", ")}</p></div>
+        `).join("")}</div>
+      </section>
     </div>
   `;
 }
@@ -3050,7 +3074,7 @@ function updateActiveNav() {
   const isMaturity = location.hash.startsWith("#/phases-and-milestones/") || location.hash.startsWith("#/maturity/");
   const section = (location.hash || "#/home").replace("#/", "").split("/")[0];
   document.querySelectorAll("[data-nav]").forEach((link) => {
-    const shouldActivate = ["roles", "tools", "trainings", "organization-units", "phases-and-milestones", "sample-maturity", "review-system", "home-sub"].includes(section)
+    const shouldActivate = ["process-team", "roles", "tools", "trainings", "organization-units", "phases-and-milestones", "sample-maturity", "review-system", "home-sub"].includes(section)
       ? link.dataset.nav === section
       : isAspice
       ? link.dataset.nav === "aspice"
@@ -3064,7 +3088,9 @@ function updateActiveNav() {
 function route() {
   updateActiveNav();
   const hash = location.hash || "#/home";
-  if (hash === "#/home-sub") {
+  if (hash === "#/process-team") {
+    renderProcessTeamPage();
+  } else if (hash === "#/home-sub") {
     renderHomeSubPage();
   } else if (hash === "#/sample-maturity" && window.SampleMaturity) {
     app.innerHTML = window.SampleMaturity.render();
