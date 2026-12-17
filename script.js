@@ -2369,6 +2369,23 @@ function renderRolesPage() {
       <section class="info-block release-authority-section"><h2>Release Authority</h2><p>Gate releases and material maturity levels use a cross-functional review. The Engineering Head / Releaser makes the decision from the evidence presented by the participants below.</p>
         <div class="release-authority-layout"><div class="release-authority-graphic">${renderReleaseAuthorityDiagram()}</div><div class="release-authority-participants"><h3>Release participants</h3><dl>${releaseParticipants.map(([role, description]) => `<div><dt>${escapeHtml(role)}</dt><dd>${escapeHtml(description)}</dd></div>`).join("")}</dl></div></div>
       </section>
+      <section class="info-block gate-workflow-section" aria-labelledby="gate-workflow-title">
+        <h2 id="gate-workflow-title">Gate release workflow</h2>
+        <p>Use this review sequence for G0–G5. The gate's entry and exit criteria and required deliverables define the evidence to review.</p>
+        <ol class="gate-workflow-steps">
+          <li><span class="gate-step-number">1</span><div><h3>Prepare the gate package</h3><p>The Program Manager and Technical Lead assemble deliverables, status, open risks, and proposed actions. Discipline leads and the NPI Manager provide their evidence.</p></div></li>
+          <li><span class="gate-step-number">2</span><div><h3>Review readiness</h3><p>QA checks completeness and compliance. The cross-functional participants review the gate criteria, evidence, deviations, and unresolved risks.</p></div></li>
+          <li><span class="gate-step-number">3</span><div><h3>Record the decision</h3><p>The Engineering Head / Releaser decides and records the decision, rationale, conditions, owners, and review evidence.</p></div></li>
+        </ol>
+        <div class="gate-decision-branch" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="gate-workflow-outcomes">
+          <article class="gate-outcome gate-go"><h3>Go</h3><p>Approve the gate release, baseline the decision and evidence, and proceed to the next stage.</p></article>
+          <article class="gate-outcome gate-conditional"><h3>Conditional Go</h3><p>Proceed only within the approved conditions. Assign each open action an owner and due date, track closure, and confirm it before the agreed next step.</p></article>
+          <article class="gate-outcome gate-no-go"><h3>No Go</h3><p>Do not release. Record the gaps, complete the required rework, update the evidence, and repeat the review.</p></article>
+        </div>
+        <p class="gate-workflow-return">If a condition is not met, return the package for review before further release.</p>
+        <nav class="gate-workflow-links" aria-label="Gate detail pages"><span>Gate details:</span>${[0,1,2,3,4,5].map(number => `<a href="#/phases-and-milestones/g${number}">G${number}</a>`).join("")}</nav>
+      </section>
       <section class="info-block engineering-roles-section"><h2>Engineering Roles</h2><div class="engineering-discipline-grid">
         ${roleDisciplines.map(([discipline, roles]) => `<article class="engineering-discipline-card"><h3><a href="#/roles/${slugify(discipline)}">${escapeHtml(discipline)}</a></h3><ul>${roles.map(role => `<li>${escapeHtml(role)}</li>`).join("")}</ul><a class="card-link" href="#/roles/${slugify(discipline)}">View descriptions and responsibilities →</a></article>`).join("")}
       </div></section>

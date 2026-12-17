@@ -797,6 +797,12 @@
         <div class="milestone-image-scroll" role="region" aria-label="Interactive maturity diagram" tabindex="0">
           <div class="milestone-image-map">
             <img src="assets/phases-and-milestones.png" width="1422" height="682" alt="Gates G0 to G5 and maturity routes for P1, P2, and P3. Select a gate or M0 to M6 maturity flag to open its definition, artifacts, actions, and readiness checklist." />
+            <a class="gate-zero-marker" href="#/phases-and-milestones/g0" aria-label="Open G0 stage gate" title="G0 stage gate">
+              <svg viewBox="0 0 76 68" aria-hidden="true" focusable="false">
+                <path d="M38 2 74 34 38 66 2 34Z" fill="#718097" stroke="#213b56" stroke-width="1.2" />
+                <text x="38" y="38" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="13" font-weight="700">G0</text>
+              </svg>
+            </a>
             ${[
               ["G0", 42, 46, 274, 59],
               ["G1", 458, 124, 82, 70],

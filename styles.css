@@ -4453,6 +4453,32 @@ input {
 .release-authority-participants dt { font-weight: 700; color: #332875; }
 .release-authority-participants dd { margin: 3px 0 0; line-height: 1.45; }
 @media (max-width: 850px) { .release-authority-layout { grid-template-columns: 1fr; } .release-authority-graphic { max-width: 560px; margin: auto; } }
+.gate-workflow-section > p { max-width: 85ch; }
+.gate-workflow-steps { display:grid; gap:25px; max-width:760px; margin:25px auto 0; padding:0; list-style:none; }
+.gate-workflow-steps li { position:relative; display:flex; gap:17px; align-items:flex-start; padding:18px 22px; border:1px solid #d8dce8; border-top:4px solid var(--brand-blue, #374888); border-radius:9px; background:#fff; box-shadow:0 6px 17px rgba(55,72,136,.09); }
+.gate-workflow-steps li:not(:last-child)::after { position:absolute; left:50%; bottom:-25px; width:2px; height:25px; background:var(--brand-blue, #374888); content:""; }
+.gate-step-number { display:grid; flex:0 0 31px; height:31px; place-items:center; border-radius:50%; background:var(--brand-blue, #374888); color:#fff; font-weight:700; }
+.gate-workflow-steps h3, .gate-outcome h3 { margin:2px 0 7px; color:var(--brand-blue, #374888); font-size:17px; }
+.gate-workflow-steps p, .gate-outcome p { margin:0; line-height:1.55; }
+.gate-decision-branch { position:relative; width:67%; height:55px; margin:auto; }
+.gate-decision-branch::before { position:absolute; left:50%; top:0; height:28px; border-left:2px solid var(--brand-blue, #374888); content:""; }
+.gate-decision-branch::after { position:absolute; left:0; right:0; top:27px; border-top:2px solid var(--brand-blue, #374888); content:""; }
+.gate-decision-branch span { position:absolute; top:27px; height:28px; border-left:2px solid var(--brand-blue, #374888); }
+.gate-decision-branch span:nth-child(1) { left:0; }
+.gate-decision-branch span:nth-child(2) { left:50%; }
+.gate-decision-branch span:nth-child(3) { right:0; }
+.gate-workflow-outcomes { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+.gate-outcome { min-height:176px; padding:18px 19px; border:1px solid #d8dce8; border-top:5px solid var(--brand-blue, #374888); border-bottom:4px solid var(--brand-red, #ed2f59); border-radius:9px; background:#fff; }
+.gate-conditional { border-top-color:#7a4388; }
+.gate-no-go { border-top-color:var(--brand-red, #ed2f59); }
+.gate-conditional h3 { color:#713e7a; }
+.gate-no-go h3 { color:#b82354; }
+.gate-workflow-return { margin:18px 0 0; padding:10px 14px; border-left:3px solid var(--brand-red, #ed2f59); background:#fff0f4; }
+.gate-workflow-links { display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin-top:18px; }
+.gate-workflow-links span { margin-right:4px; font-weight:700; color:var(--brand-blue, #374888); }
+.gate-workflow-links a { padding:6px 11px; border:1px solid var(--brand-blue, #374888); border-radius:5px; color:var(--brand-blue, #374888); font-weight:700; }
+.gate-workflow-links a:hover { background:var(--brand-blue, #374888); color:#fff; }
+@media (max-width:850px) { .gate-workflow-outcomes { grid-template-columns:1fr; } .gate-decision-branch { display:none; } .gate-workflow-outcomes { margin-top:25px; } .gate-outcome { min-height:0; } }
 .sample-maturity-table-wrap { overflow-x:auto; border:1px solid #d8dce7; border-radius:8px; }
 .sample-maturity-table { width:100%; min-width:1040px; border-collapse:separate; border-spacing:0; table-layout:fixed; font-size:12.5px; line-height:1.48; }
 .sample-maturity-table th, .sample-maturity-table td { padding:12px 13px; border-right:1px solid #d8dce7; border-bottom:1px solid #d8dce7; vertical-align:top; overflow-wrap:break-word; }
@@ -4475,6 +4501,10 @@ input {
 .phases-page .milestone-image-link:hover,.phases-page .milestone-image-link:focus-visible { background:rgba(255,255,255,.08); outline:3px solid #fff; outline-offset:2px; }
 .phases-page .gate-image-link { position:absolute; display:block; cursor:pointer; border-radius:2px; background:transparent; border:0; box-shadow:none; opacity:1; }
 .phases-page .gate-image-link:hover,.phases-page .gate-image-link:focus-visible { background:rgba(255,255,255,.10); outline:3px solid #fff; outline-offset:2px; }
+.gate-zero-marker { position:absolute; left:16.53%; top:18.33%; width:5.34%; aspect-ratio:76/68; display:block; filter:drop-shadow(1px 3px 3px rgba(23,36,55,.25)); }
+.gate-zero-marker svg { display:block; width:100%; height:100%; }
+.gate-zero-marker:hover { transform:scale(1.06); }
+.gate-zero-marker:focus-visible { outline:3px solid var(--brand-red, #ed2f59); outline-offset:3px; }
 .gate-list { display:grid; gap:9px; margin:0; padding-left:22px; color:#4c5d70; line-height:1.5; }
 .gate-list li::marker { color:var(--maturity-color); }
 .gate-section .maturity-table th:first-child,.gate-section .maturity-table td:first-child { width:24%; }
