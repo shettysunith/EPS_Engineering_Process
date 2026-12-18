@@ -1115,6 +1115,9 @@ input {
 .process-team-group { padding: 14px 0; border-top: 1px solid var(--line); }
 .process-team-group h2 { margin: 0 0 6px; font-size: 18px; }
 .process-team-group p { margin: 0; line-height: 1.6; }
+.process-team-people { display:grid; gap:10px; margin:0; padding:0; list-style:none; }
+.process-team-people li { display:flex; align-items:center; gap:12px; min-height:38px; }
+.process-team-people img { display:block; width:28px; height:38px; object-fit:contain; mix-blend-mode:multiply; }
 
 .home-header h1 {
   margin: 0;

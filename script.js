@@ -2917,7 +2917,7 @@ function renderProcessTeamPage() {
       <section class="info-block">
         <h1>Process Team</h1>
         <div class="process-team-list">${processTeam.map((group) => `
-          <div class="process-team-group"><h2>${escapeHtml(group.title)}</h2><p>${group.people.map(escapeHtml).join(", ")}</p></div>
+          <div class="process-team-group"><h2>${escapeHtml(group.title)}</h2><ul class="process-team-people">${group.people.map((person) => `<li><img src="assets/process-team-person.png" alt="" aria-hidden="true" /><span>${escapeHtml(person)}</span></li>`).join("")}</ul></div>
         `).join("")}</div>
       </section>
     </div>
