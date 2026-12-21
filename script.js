@@ -2804,7 +2804,7 @@ function renderHomeSubPage() {
   ];
   const milestoneVisuals = [
     ["📋", "Quote approval"], ["💡", "Product concept"], ["📐", "Design freeze"],
-    ["⚙️", "Industrialization"], ["🔍", "PPAP samples"], ["🏭", "Series production"],
+    ["⚙️", "Industrialization"], ['<img src="assets/ppap-samples.png" width="27" height="26" alt="">', "PPAP samples"], ["🏭", "Series production"],
     ["📦", "Spare parts"]
   ];
   const gates = [
