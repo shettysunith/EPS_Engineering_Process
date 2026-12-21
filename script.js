@@ -2792,25 +2792,20 @@ function renderSearchResults(query) {
 }
 
 function renderHomeSubPage() {
-  const gateNames = ["G0 – Opportunity Screen/Quote Approved", "G1 – Product Conceptualization", "G2 – Design Frozen", "G3 – Design Validation", "G4 – Production Readiness", "G5 – Series Production / Production Approved", "Post Production"];
+  const gateNames = ["G0 – Opportunity Screen/Quote Approved", "G1 – Product Conceptualization", "G2 – Design Freeze", "G3 – Industrialization & start of Product validation", "G4 – Production Readiness / PPAP samples", "G5 – Series Production / Production Approved", "Post Production/ Spare Parts"];
   const gateDescriptions = [
     "The quotation package is released for submission to the customer.",
-    "The Convert the approved opportunity into a feasible product concept. Management has given the authorization to start the development project.",
-    "The development project is staffed, planned and ready to start.",
-    "The robust design covering the full functionality and efficient manufacturability is defined for all items.",
-    "Prove the line and supply chain can produce at quality and rate.",
+    "Convert the approved opportunity into a feasible product concept. Management has given the authorization to start the development project. The development project is staffed, planned and ready to start. Product architecture finalization.",
+    "Architecture freeze, DV completed, design release.",
+    "Sourcing and production-planning readiness is achieved, design activities are complete and the final component spec is ready. At this status the delivery of tooling and equipment required for material production must be completed and then non-purchased material is ready for PV production.",
+    "Prove the line and supply chain can produce at quality and rate. PV completed. Authorizes the production of initial samples and submission to customer.",
     "Ready for start of unlimited series production and are approved by the customer through PPAP. The plant is responsible for the production of the product.",
-    "The development project is finished. The BU continues to be responsible for the product. The plant is responsible for the production of the product."
+    "The development project is finished. Material remains available for service-part production and customer support. Responsibilities are limited to warranty, legal, or agreed support."
   ];
-  const materialNames = ["M0 – Prototype Defined", "M1 – Prototype Readiness", "M2 – Development Approved", "M3 – Material Verified / Validation", "M4 – PPAP Readiness", "M5 – Material Approved", "M6 – Spare Parts & EOL"];
-  const materialDescriptions = [
-    "The material is sufficiently defined for quotation, customer information, prototype planning, and preliminary procurement.",
-    "The material is mature enough to build and deliver prototypes for the agreed customer purpose and volume.",
-    "The design and documentation are complete enough to begin sourcing, detailed development, and introduction activities.",
-    "Sourcing and production-planning readiness is achieved, design activities are complete and the final component spec is ready.",
-    "Tooling and production equipment are available, and the material is ready for limited-series production and PPAP activities.",
-    "Product validation is complete and the material is approved for series production and customer delivery.",
-    "Material remains available for service-part production, customer support. End of Life: Material delivery obligations are complete; remaining responsibilities are limited to warranty, legal, or agreed support."
+  const milestoneVisuals = [
+    ["📋", "Quote approval"], ["💡", "Product concept"], ["📐", "Design freeze"],
+    ["⚙️", "Industrialization"], ["🔍", "PPAP samples"], ["🏭", "Series production"],
+    ["📦", "Spare parts"]
   ];
   const gates = [
     "Nomination Letter (project key roles defined and committed)*|Project Risk List|Commercial Quotation Package|Service Part Concept|DFM and Feasibility Analysis|Quote (PCIS)|Quality Concept|Warranty Concept",
@@ -2828,28 +2823,62 @@ function renderHomeSubPage() {
     "BQR: Build Q-Gate Report|DV: Design Validation Report|FSM Review Report (FSM3)|PTS: Production Process Test Specification|DTP (Data to Production)|SW Units (PV Version)",
     "FSM Review Report (FSM4)|IMDS Record (released)|Process Audit Report|Supplier PSW (released)|ISIR (checked)|IMDS Record|Recycling Passport|SW Units (final version)|SW Configuration for final Series verified|3rd Party SW: Final Release Review",
     "CQM: Component Qualification Matrix|Product Validation (PV) Report|PSW (signed by Customer)|Supplier PSW",
-    ""
+    "Approved phase-out and support plan|Spare parts and inventory disposition|Archived product and process baseline|End-of-life closure and handover record"
   ];
   const sharedInputs = "PALI: Project Action Item List|Project Plan|Project Risk List|Project Schedule|ePSR: Project Status Report|LSR: Launch Status Report|System Status Sheet|System Test Status Sheet|Domain Status Sheets (EE; ME; SW)|Review Protocols";
-  const list = value => value ? `<ul>${value.split("|").map(item => `<li>${escapeHtml(item)}</li>`).join("")}</ul>` : "<span>—</span>";
-  const matrix = (labels, entries, title) => `<div class="governance-table-scroll"><table class="governance-matrix"><caption>${escapeHtml(title)}</caption><thead><tr>${labels.map(label => `<th scope="col">${escapeHtml(label)}</th>`).join("")}</tr></thead><tbody><tr>${entries.map(items => `<td>${list(items)}</td>`).join("")}</tr></tbody></table></div>`;
+  const workProducts = gates.map((entries, index) => [...entries.split("|"), ...materials[index].split("|")]);
+  const moveProducts = (from, to, ...items) => {
+    workProducts[from] = workProducts[from].filter(item => !items.includes(item));
+    workProducts[to].push(...items);
+  };
+  // Follow the revised exit criteria for DV, sourcing/tooling readiness, and PV.
+  moveProducts(3, 2, "DV (passed)*", "DV: Design Validation Report");
+  moveProducts(2, 3, "Supplier Offers", "Supplier RFQ Package", "Sourcing Contract (sourcing process)", "Sourcing Decision & Documentation", "Sourcing Decision", "Equipment Documentation", "Order for Long Lead Parts / Tooling", "Supplier Run@Rate Self Assessment", "SLC: Supplier Safe Launch Concept", "SCR: Supplier Component Review");
+  moveProducts(5, 4, "Product Validation (PV) Report (passed)*", "Product Validation (PV) Report", "BQR (PPAP run)");
+  const equivalentProducts = new Map([
+    ["FSM Review Report (FSM2)", "FSM2 Review Report"],
+    ["FSM Review Report (FSM3)", "FSM3 Review Report"],
+    ["FSM Review Report (FSM4)", "FSM4 Review Report"],
+    ["DV (passed)*", "DV: Design Validation Report (passed)*"],
+    ["DV: Design Validation Report", "DV: Design Validation Report (passed)*"],
+    ["Sourcing Decision", "Sourcing Decision & Documentation"],
+    ["Product Validation (PV) Report", "Product Validation (PV) Report (passed)*"],
+    ["PTS (in plant SAP)", "PTS: Production Process Test Specification (in plant SAP)"],
+    ["PTS: Production Process Test Specification", "PTS: Production Process Test Specification (in plant SAP)"],
+    ["IMDS Record", "IMDS Record (released)"]
+  ]);
+  const mergedProducts = workProducts.map(items => [...new Map(items.map(item => {
+    const label = equivalentProducts.get(item) || item;
+    return [label.toLowerCase(), label];
+  })).values()]);
+  const list = items => `<ul>${items.map(item => `<li>${escapeHtml(item)}</li>`).join("")}</ul>`;
   app.innerHTML = `
     <div class="governance-page">
       <div class="breadcrumb"><a href="#/home">Home</a><span>/</span><span>Home-Sub</span></div>
       <header class="governance-hero">
-        <h1>Mapping of Governance decisions to Material status</h1>
-        <p>Project milestone decisions mapped to the corresponding material maturity status.</p>
+        <h1>Project milestones</h1>
+        <p>Follow the project from customer quotation through series production and spare parts support.</p>
+        <ol class="governance-journey" aria-label="Project milestone sequence">
+          ${milestoneVisuals.map(([icon, label], index) => `<li><span class="governance-journey-icon" aria-hidden="true">${icon}</span><strong>${index < 6 ? `G${index}` : "Post production"}</strong><span>${label}</span></li>`).join("")}
+        </ol>
       </header>
-      <section class="governance-card governance-map-card" aria-label="Governance decisions and material status mapping">
-        <div class="governance-stage-list"><div><h2>Project milestones</h2>${gateNames.map((name, i) => `<p><strong>${escapeHtml(name)}</strong><span>${escapeHtml(gateDescriptions[i])}</span></p>`).join("")}</div><div><h2>Material status</h2>${materialNames.map((name, i) => `<p><strong>${escapeHtml(name)}</strong><span>${escapeHtml(materialDescriptions[i])}</span></p>`).join("")}</div></div>
+      <section class="governance-milestones" aria-label="Milestone descriptions">
+        ${gateNames.map((name, index) => {
+          const [icon] = milestoneVisuals[index];
+          const code = index < 6 ? `G${index}` : "Post production";
+          const heading = index < 6 ? name.split(" – ")[1] : "Spare Parts";
+          return `<article class="governance-milestone"><div class="governance-milestone-label"><span aria-hidden="true">${icon}</span><strong>${code}</strong></div><h2>${escapeHtml(heading)}</h2><p>${escapeHtml(gateDescriptions[index])}</p></article>`;
+        }).join("")}
       </section>
       <section class="governance-card governance-flyer-card" aria-labelledby="governance-flyer-heading">
-        <h2 id="governance-flyer-heading">Gate and material status work products</h2>
+        <h2 id="governance-flyer-heading">Gate work products</h2>
         <div class="governance-matrix-surface">
-          <div class="governance-phase-strip"><span>Predevelopment</span><span>Development</span><span>Series production</span><span>Post production</span></div>
-          ${matrix(gateNames, gates, "Gates · Project work products")}
-          ${matrix(materialNames, materials, "Material levels · Domain work products (SYS, SW, Algo, HW, ME)")}
-          <aside class="governance-shared-input"><h3>Input for all milestones</h3>${list(sharedInputs)}<p>Continuous tasks: Change Management; Problem Solving.</p></aside>
+          <table class="governance-matrix governance-merged-matrix">
+            <caption>Project and material work products by gate</caption>
+            <thead><tr><th scope="col">Project milestone</th><th scope="col">Work products</th></tr></thead>
+            <tbody>${gateNames.map((name, index) => `<tr><th scope="row">${escapeHtml(name)}</th><td>${list(mergedProducts[index])}</td></tr>`).join("")}</tbody>
+          </table>
+          <aside class="governance-shared-input"><h3>Input for all milestones</h3>${list(sharedInputs.split("|"))}<p>Continuous tasks: Change Management; Problem Solving.</p></aside>
           <p class="governance-originals">Original references: <a href="assets/governance-material-status.png" target="_blank" rel="noopener">governance mapping</a> · <a href="assets/governance-flyer.png" target="_blank" rel="noopener">work-product matrix</a></p>
         </div>
       </section>
