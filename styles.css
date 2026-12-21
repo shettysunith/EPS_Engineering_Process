@@ -4518,8 +4518,9 @@ input {
 .sample-maturity-table thead th:nth-child(6) { width:16%; }
 .sample-maturity-table thead th:nth-child(7) { width:17%; }
 .sample-maturity-table tbody th { background:#f2f1f9; color:#302a72; text-align:left; font-weight:700; }
-.sample-maturity-table tbody tr:nth-child(even) td { background:#faf9fc; }
-.sample-maturity-table tbody tr:hover td { background:#f7f0f8; }
+.sample-maturity-table tbody tr:not(.sample-focus):nth-child(even) td { background:#faf9fc; }
+.sample-maturity-table tbody tr:not(.sample-focus):hover td { background:#f7f0f8; }
+.sample-maturity-table tbody tr.sample-focus > * { background:#fffdeb; }
 @media(max-width:1180px) { .engineering-discipline-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media(max-width:600px) { .engineering-discipline-grid { grid-template-columns:minmax(0,1fr); } }
 .phases-page .milestone-image-link { background:transparent; border:0; box-shadow:none; opacity:1; }

@@ -88,7 +88,7 @@
     <section class="detail-hero"><div class="hero-panel"><h1>Sample Maturity</h1><p>ADAS Sample Maturity Overview — PoC to D-Sample</p></div></section>
     <section class="info-block"><h2>Maturity Overview</h2><div class="sample-maturity-table-wrap" role="region" aria-label="Sample maturity overview table" tabindex="0">
       <table class="sample-maturity-table"><thead><tr>${rows[0].map(heading => `<th scope="col">${escape(heading)}</th>`).join("")}</tr></thead>
-      <tbody>${rows.slice(1).map(row => `<tr><th scope="row">${escape(row[0])}</th>${row.slice(1).map(value => `<td>${escape(value)}</td>`).join("")}</tr>`).join("")}</tbody></table>
+      <tbody>${rows.slice(1).map(row => `<tr class="${/^(B0-Sample|B1-Sample|B-Sample|C-Sample|D-Sample)$/.test(row[0]) ? "sample-focus" : ""}"><th scope="row">${escape(row[0])}</th>${row.slice(1).map(value => `<td>${escape(value)}</td>`).join("")}</tr>`).join("")}</tbody></table>
     </div></section>
   </div>`;
   window.SampleMaturity = { render };
