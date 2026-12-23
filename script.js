@@ -2793,19 +2793,21 @@ function renderSearchResults(query) {
 
 function renderHomeSubPage() {
   const gateNames = ["G0 – Opportunity Screen/Quote Approved", "G1 – Product Conceptualization", "G2 – Design Freeze", "G3 – Industrialization & start of Product validation", "G4 – Production Readiness / PPAP samples", "G5 – Series Production / Production Approved", "Post Production/ Spare Parts"];
-  const gateDescriptions = [
-    "The quotation package is released for submission to the customer.",
-    "Convert the approved opportunity into a feasible product concept. Management has given the authorization to start the development project. The development project is staffed, planned and ready to start. Product architecture finalization.",
-    "Architecture freeze, DV completed, design release.",
-    "Sourcing and production-planning readiness is achieved, design activities are complete and the final component spec is ready. At this status the delivery of tooling and equipment required for material production must be completed and then non-purchased material is ready for PV production.",
-    "Prove the line and supply chain can produce at quality and rate. PV completed. Authorizes the production of initial samples and submission to customer.",
-    "Ready for start of unlimited series production and are approved by the customer through PPAP. The plant is responsible for the production of the product.",
-    "The development project is finished. Material remains available for service-part production and customer support. Responsibilities are limited to warranty, legal, or agreed support."
+  const postProductionDescription = "The development project is finished. Material remains available for service-part production and customer support. Responsibilities are limited to warranty, legal, or agreed support.";
+  const reviewRows = [
+    ["PRE-R&D (UNGATED)","G0 Opportunity Screen/Quote Approved","Quote package for review","The quotation package is approved for submission to the customer.","Submission of quote package to the customer"],
+    ["PRE-DEVELOPMENT","G1 Product Conceptualization","LOI from Customer|Project Charter|Project Management Plan|Final concept (concept frozen for design)","Approval for final concept (concept frozen for design)","Start of Design definition"],
+    ["DEVELOPMENT","G2 Design Definition","Design Defined","Approval for start of DV","DV start|Start / detailing of production planning"],
+    ["","G3 Design Freeze","BOM, Drawings ready to be delivered to the plants|DV completed|Purchase Parts released|Initial Process FMEA","Approval for Design Freeze & start of Industrialization","Release of BOM, DRWs to the Plant|Start of Industrialization"],
+    ["","G4.A Industrialization & Start of Product Validation","Series Control Plan|Line release","Approval for production of PV samples","PV Start"],
+    ["","G4.B Production Readiness / PPAP Build","PV Results","Approval for production of PPAP Samples","Authorizes the production of initial samples and submission to customer."],
+    ["SERIES PRODUCTION","G5 Start of Series Production","Approved PPAP from customer","Approval for start of series production","Start of series production"]
   ];
   const milestoneVisuals = [
-    ["📋", "Quote approval"], ["💡", "Product concept"], ["📐", "Design freeze"],
-    ["⚙️", "Industrialization"], ['<img src="assets/ppap-samples.png" width="27" height="26" alt="">', "PPAP samples"], ["🏭", "Series production"],
-    ["📦", "Spare parts"]
+    ["📋", "G0", "Quote approval"], ["💡", "G1", "Product concept"], ["📐", "G2", "Design Definition"],
+    ["⚙️", "G3", "Design Freeze"], ["🏗️", "G4A", "Industrialization/PV start"],
+    ['<img src="assets/ppap-samples.png" width="27" height="26" alt="">', "G4B", "Production readiness"],
+    ["🏭", "G5", "Series production"], ["📦", "Post production", "Spare parts"]
   ];
   const gates = [
     "Nomination Letter (project key roles defined and committed)*|Project Risk List|Commercial Quotation Package|Service Part Concept|DFM and Feasibility Analysis|Quote (PCIS)|Quality Concept|Warranty Concept",
@@ -2859,16 +2861,18 @@ function renderHomeSubPage() {
         <h1>Project milestones</h1>
         <p>Follow the project from customer quotation through series production and spare parts support.</p>
         <ol class="governance-journey" aria-label="Project milestone sequence">
-          ${milestoneVisuals.map(([icon, label], index) => `<li><span class="governance-journey-icon" aria-hidden="true">${icon}</span><strong>${index < 6 ? `G${index}` : "Post production"}</strong><span>${label}</span></li>`).join("")}
+          ${milestoneVisuals.map(([icon, code, label]) => `<li><span class="governance-journey-icon" aria-hidden="true">${icon}</span><strong>${code}</strong><span>${label}</span></li>`).join("")}
         </ol>
       </header>
-      <section class="governance-milestones" aria-label="Milestone descriptions">
-        ${gateNames.map((name, index) => {
-          const [icon] = milestoneVisuals[index];
-          const code = index < 6 ? `G${index}` : "Post production";
-          const heading = index < 6 ? name.split(" – ")[1] : "Spare Parts";
-          return `<article class="governance-milestone"><div class="governance-milestone-label"><span aria-hidden="true">${icon}</span><strong>${code}</strong></div><h2>${escapeHtml(heading)}</h2><p>${escapeHtml(gateDescriptions[index])}</p></article>`;
-        }).join("")}
+      <section class="governance-card" aria-label="Gate review decisions">
+        <div class="governance-table-scroll" role="region" aria-label="Gate review table" tabindex="0">
+          <table class="governance-matrix governance-review-matrix">
+            <caption>Gate review inputs, decisions, and authorizations</caption>
+            <thead><tr><th scope="col">Phase</th><th scope="col">Gate</th><th scope="col">Precondition / Input for Gate Review</th><th scope="col">Important Gate Decisions</th><th scope="col">Effect / Authorizes</th></tr></thead>
+            ${reviewRows.map(([phase, gate, ...cells], index) => `${phase ? "<tbody>" : ""}<tr>${phase ? `<th scope="rowgroup" rowspan="${index === 2 ? 4 : 1}">${escapeHtml(phase)}</th>` : ""}<th scope="row">${escapeHtml(gate)}</th>${cells.map(cell => `<td>${cell.split("|").map(escapeHtml).join("<br>")}</td>`).join("")}</tr>${index === 0 || index === 1 || index >= 5 ? "</tbody>" : ""}`).join("")}
+            <tbody><tr><th scope="rowgroup">POST PRODUCTION / SPARE PARTS</th><td></td><td colspan="3">${escapeHtml(postProductionDescription)}</td></tr></tbody>
+          </table>
+        </div>
       </section>
       <section class="governance-card governance-flyer-card" aria-labelledby="governance-flyer-heading">
         <h2 id="governance-flyer-heading">Gate work products</h2>

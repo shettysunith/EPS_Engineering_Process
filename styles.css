@@ -500,10 +500,11 @@ input {
 .governance-stage-list strong { color:#15151b; }
 .governance-stage-list span { color:#a01692; }
 
-.governance-journey { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:12px; margin:22px 0 0; padding:16px 12px; list-style:none; border:1px solid #ffffff38; border-radius:10px; background:#17153430; }
+.governance-journey { display:grid; grid-template-columns:repeat(8,minmax(0,1fr)); gap:12px; margin:22px 0 0; padding:16px 12px; list-style:none; border:1px solid #ffffff38; border-radius:10px; background:#17153430; }
 .governance-journey li { position:relative; display:grid; justify-items:center; align-content:start; gap:5px; text-align:center; color:#fff; font-size:12px; }
 .governance-journey li:not(:last-child)::after { content:"›"; position:absolute; left:calc(100% - 3px); top:8px; color:#fff; font-size:22px; }
 .governance-journey-icon, .governance-milestone-label span { display:grid; place-items:center; width:38px; height:38px; border-radius:9px; background:#fff; font-size:20px; }
+.governance-journey-icon { filter:grayscale(1); }
 .governance-milestones { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin:16px 0; }
 .governance-milestone { padding:18px; border:1px solid var(--line); border-top:3px solid var(--brand-blue); border-radius:10px; background:#fff; }
 .governance-milestone:last-child { grid-column:1/-1; border-top-color:var(--brand-red); }
@@ -522,6 +523,11 @@ input {
 .governance-phase-strip span:nth-child(3) { background:#4c9e31; }
 .governance-phase-strip span:nth-child(4) { background:#ec702a; }
 .governance-table-scroll { overflow-x:auto; margin-bottom:12px; }
+.governance-matrix.governance-review-matrix { min-width:820px; font-family:inherit; font-size:13px; line-height:1.5; }
+.governance-review-matrix th, .governance-review-matrix td { padding:10px; }
+.governance-matrix.governance-review-matrix thead th { background:#d5edb8; color:#23351c; }
+.governance-matrix.governance-review-matrix th[scope="rowgroup"] { width:14%; background:#346d9d; color:#fff; vertical-align:middle; }
+.governance-matrix.governance-review-matrix th[scope="row"] { width:23%; background:var(--brand-blue-soft); color:var(--brand-blue); }
 .governance-matrix { width:100%; min-width:1120px; border-collapse:collapse; table-layout:fixed; font:11px/1.32 Arial,sans-serif; }
 .governance-matrix caption { padding:9px 10px; border:1px solid #9ba7bb; border-bottom:0; background:#e8eaf4; color:#2f2a78; text-align:left; font-size:13px; font-weight:700; }
 .governance-matrix th, .governance-matrix td { border:1px solid #aeb7c6; vertical-align:top; }
