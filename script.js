@@ -2806,7 +2806,7 @@ function renderHomeSubPage() {
   const milestoneVisuals = [
     ["📋", "G0", "Quote approval"], ["💡", "G1", "Product concept"], ["📐", "G2", "Design Definition"],
     ["⚙️", "G3", "Design Freeze"], ["🏗️", "G4A", "Industrialization/PV start"],
-    ['<img src="assets/ppap-samples.png" width="27" height="26" alt="">', "G4B", "Production readiness"],
+    ['<img src="assets/ppap-samples.png" width="27" height="26" alt="">', "G4B", "Production readiness/ PPAP build"],
     ["🏭", "G5", "Series production"], ["📦", "Post production", "Spare parts"]
   ];
   const gates = [
