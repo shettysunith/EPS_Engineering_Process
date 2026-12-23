@@ -2798,8 +2798,8 @@ function renderHomeSubPage() {
     ["PRE-R&D (UNGATED)","G0 Opportunity Screen/Quote Approved","Quote package for review","The quotation package is approved for submission to the customer.","Submission of quote package to the customer"],
     ["PRE-DEVELOPMENT","G1 Product Conceptualization","LOI from Customer|Project Charter|Project Management Plan|Final concept (concept frozen for design)","Approval for final concept (concept frozen for design)","Start of Design definition"],
     ["DEVELOPMENT","G2 Design Definition","Design Defined","Approval for start of DV","DV start|Start / detailing of production planning"],
-    ["","G3 Design Freeze","BOM, Drawings ready to be delivered to the plants|DV completed|Purchase Parts released|Initial Process FMEA","Approval for Design Freeze & start of Industrialization","Release of BOM, DRWs to the Plant|Start of Industrialization"],
-    ["","G4.A Industrialization & Start of Product Validation","Series Control Plan|Line release","Approval for production of PV samples","PV Start"],
+    ["","G3 Design Freeze","BOM, Drawings ready to be delivered to the plants|DV completed|Initial Process FMEA","Approval for Design Freeze & start of Industrialization","Release of BOM, DRWs to the Plant|Start of Industrialization"],
+    ["","G4.A Industrialization & Start of Product Validation","Series Control Plan|Line release|Purchase Parts released","Approval for production of PV samples","PV Start"],
     ["","G4.B Production Readiness / PPAP Build","PV Results","Approval for production of PPAP Samples","Authorizes the production of initial samples and submission to customer."],
     ["SERIES PRODUCTION","G5 Start of Series Production","Approved PPAP from customer","Approval for start of series production","Start of series production"]
   ];
